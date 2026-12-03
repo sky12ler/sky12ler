@@ -1,0 +1,63 @@
+name: Refresh animated profile cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 2 * * *"
+  push:
+    branches:
+      - main
+      - animated-profile-redesign
+    paths:
+      - "profile/**"
+      - ".github/workflows/profile-cards.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out this branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: profile/requirements.txt
+
+      - name: Install renderer dependencies
+        run: python -m pip install --disable-pip-version-check -r profile/requirements.txt
+
+      - name: Render animated cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python profile/render.py
+
+      - name: Validate generated SVG XML
+        run: python profile/validate.py
+
+      - name: Commit changed generated data and cards
+        if: github.ref == 'refs/heads/main'
+        shell: bash
+        run: |
+          git add -- profile/cards profile/assets/github-data.json profile/assets/avatar.jpg
+          if git diff --cached --quiet; then
+            echo "No generated changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(profile): refresh animated GitHub cards"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

@@ -1,0 +1,155 @@
+{
+  "stats": {
+    "public_repositories": 19,
+    "followers": 10,
+    "following": 10,
+    "stars": 1,
+    "commits": null,
+    "pull_requests": null,
+    "issues": null,
+    "yearly_contributions": null,
+    "current_streak": null,
+    "longest_streak": null,
+    "last_updated": "2026-12-03",
+    "account_created": "2023-10-23T07:24:59Z"
+  },
+  "languages": {
+    "TypeScript": 974168,
+    "CSS": 294935,
+    "JavaScript": 577381,
+    "HTML": 126880,
+    "Jupyter Notebook": 3296316,
+    "Batchfile": 1449,
+    "PLpgSQL": 39346,
+    "Python": 66823714,
+    "Shell": 7038,
+    "Dockerfile": 278,
+    "C++": 5143160,
+    "Cython": 2102256,
+    "C": 594753,
+    "Fortran": 40333,
+    "PowerShell": 25697,
+    "Go Template": 8359,
+    "Roff": 7581,
+    "Meson": 4624,
+    "CMake": 2547,
+    "Jinja": 1570,
+    "Smarty": 127,
+    "PLSQL": 204071,
+    "Java": 97705
+  },
+  "contributions": [],
+  "achievements": [
+    "YOLO"
+  ],
+  "repositories": [
+    {
+      "name": "LogiWise",
+      "url": "https://github.com/sky12ler/LogiWise",
+      "stars": 0,
+      "language": "TypeScript"
+    },
+    {
+      "name": "myPortfolio",
+      "url": "https://github.com/sky12ler/myPortfolio",
+      "stars": 0,
+      "language": "JavaScript"
+    },
+    {
+      "name": "Data-Science-NYPD-Crime-Pattern-Analysis",
+      "url": "https://github.com/sky12ler/Data-Science-NYPD-Crime-Pattern-Analysis",
+      "stars": 0,
+      "language": null
+    },
+    {
+      "name": "Machine-Learning-IT-Salary-Category-Prediction",
+      "url": "https://github.com/sky12ler/Machine-Learning-IT-Salary-Category-Prediction",
+      "stars": 0,
+      "language": "Jupyter Notebook"
+    },
+    {
+      "name": "AQUASHIFT",
+      "url": "https://github.com/sky12ler/AQUASHIFT",
+      "stars": 0,
+      "language": "JavaScript"
+    },
+    {
+      "name": "CustomerPulse-AI",
+      "url": "https://github.com/sky12ler/CustomerPulse-AI",
+      "stars": 0,
+      "language": "TypeScript"
+    },
+    {
+      "name": "Adaptive-General-Purpose-AI-Agent",
+      "url": "https://github.com/sky12ler/Adaptive-General-Purpose-AI-Agent",
+      "stars": 0,
+      "language": "Python"
+    },
+    {
+      "name": "BC2-AI-Key-Account-Manager",
+      "url": "https://github.com/sky12ler/BC2-AI-Key-Account-Manager",
+      "stars": 0,
+      "language": "Python"
+    },
+    {
+      "name": "hackattack-cache",
+      "url": "https://github.com/sky12ler/hackattack-cache",
+      "stars": 1,
+      "language": "JavaScript"
+    },
+    {
+      "name": "BC4-intelligent-Procurement-Planning-Agent",
+      "url": "https://github.com/sky12ler/BC4-intelligent-Procurement-Planning-Agent",
+      "stars": 0,
+      "language": "TypeScript"
+    },
+    {
+      "name": "Kampar-Street-Food-Website",
+      "url": "https://github.com/sky12ler/Kampar-Street-Food-Website",
+      "stars": 0,
+      "language": null
+    },
+    {
+      "name": "sky12ler",
+      "url": "https://github.com/sky12ler/sky12ler",
+      "stars": 0,
+      "language": null
+    },
+    {
+      "name": "-AWS-Project-Giftos-E-commerce-Platform",
+      "url": "https://github.com/sky12ler/-AWS-Project-Giftos-E-commerce-Platform",
+      "stars": 0,
+      "language": null
+    },
+    {
+      "name": "Certificates",
+      "url": "https://github.com/sky12ler/Certificates",
+      "stars": 0,
+      "language": null
+    },
+    {
+      "name": "Promotion-DBMS",
+      "url": "https://github.com/sky12ler/Promotion-DBMS",
+      "stars": 0,
+      "language": "PLSQL"
+    },
+    {
+      "name": "GUI-SMS",
+      "url": "https://github.com/sky12ler/GUI-SMS",
+      "stars": 0,
+      "language": "Java"
+    },
+    {
+      "name": "FET09",
+      "url": "https://github.com/sky12ler/FET09",
+      "stars": 0,
+      "language": null
+    },
+    {
+      "name": "LeaveApplicationSystem",
+      "url": "https://github.com/sky12ler/LeaveApplicationSystem",
+      "stars": 0,
+      "language": "JavaScript"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "profile": {
+    "name": "Hii Zi Wei",
+    "preferred_name": "Skyler",
+    "username": "sky12ler",
+    "headline": "First-Class Computer Science Graduate · Jabil Ex-Intern",
+    "slogan": "Building Intelligent Systems. Engineering Real Impact.",
+    "location": "Malaysia",
+    "university": "Universiti Tunku Abdul Rahman",
+    "degree": "Bachelor of Computer Science (Honours)",
+    "education_period": "October 2023 – October 2026",
+    "cgpa": "3.96/4.00",
+    "availability": "Open to Work · January 2027",
+    "preferred_locations": "Malaysia · Singapore",
+    "roles": ["AI Solution Engineer", "Cloud Engineer", "Data Engineer & Analyst", "Software Engineer"],
+    "avatar_url": "https://avatars.githubusercontent.com/u/148750432?v=4"
+  },
+  "links": {
+    "github": "https://github.com/sky12ler",
+    "linkedin": "https://www.linkedin.com/in/zi-wei-hii-b651532b0/",
+    "portfolio": "https://my-portfolio-snowy-eta.vercel.app/",
+    "email": "mailto:cziwei0112@gmail.com"
+  },
+  "about": [
+    ["Hey! What do you build?", "I build intelligent AI systems, scalable cloud applications and automated enterprise workflows that solve real-world problems."],
+    ["What's your background?", "I'm a First-Class Computer Science graduate from UTAR with a CGPA of 3.96/4.00 and a former IT Intern at Jabil GBS."],
+    ["What makes your AI projects different?", "I focus on reliable AI responses, measurable performance, responsible AI, system architecture and engineering beyond just building chatbots."],
+    ["What are you working towards?", "Production-grade Agentic AI, scalable cloud infrastructure and intelligent automation. Open to new opportunities from January 2027!"]
+  ],
+  "impact": [
+    {"value": "100%", "label": "Specialist Routing Accuracy", "context": "80-question FYP development benchmark"},
+    {"value": "88.3%", "label": "Fewer Unsupported AI Claims", "context": "Controlled FYP response evaluation"},
+    {"value": "71.71%", "label": "Lower Input-Token Consumption", "context": "119 fields preserved across 24 images"},
+    {"value": "70–80%", "label": "Faster Document Review", "context": "VeriCargo prototype evaluation"},
+    {"value": "~98%", "label": "Active Processing Time Reduction", "context": "Simulated Tariff Co-Pilot workflow"},
+    {"value": "9.93M", "label": "Crime Records Analysed", "context": "NYPD data science project"}
+  ],
+  "technologies": [
+    ["Python", "PyTorch", "Hugging Face", "Google Gemini", "NVIDIA CUDA", "TensorFlow", "Scikit-learn", "XGBoost", "Pandas", "NumPy", "Power BI", "Matplotlib"],
+    ["Amazon Web Services", "Google Cloud", "Microsoft Azure", "Huawei Cloud", "Alibaba Cloud", "Amazon SageMaker", "Amazon Bedrock", "Google Cloud Run", "AWS Lambda", "Linux", "Git", "GitHub"],
+    ["JavaScript", "TypeScript", "C++", "Java", "React", "Next.js", "Node.js", "FastAPI", "Flutter", "MySQL", "MongoDB", "Firebase"]
+  ],
+  "expertise": [
+    "LLMs · RAG · Agentic AI · Multi-Agent Systems",
+    "LoRA/QLoRA · PEFT · Google ADK · OCR",
+    "Prompt Engineering · AI Governance · Model Evaluation",
+    "MLOps · Cloud Architecture · REST APIs · OAuth 2.0 · AES-256-GCM"
+  ],
+  "projects": [
+    {"slug": "fyp", "title": "Multi-Agent AI Routing", "category": "AI Engineering · Final Year Research", "metric": "100% Specialist Routing Accuracy", "description": "Hybrid multi-agent system combining specialist routing, RAG, local LLM inference, LoRA fine-tuning, OCR and Gemini fallback.", "details": ["80-question development benchmark · Macro-F1 1.00", "Two 7B adapters · 1,600 curated examples", "88.3% fewer unsupported claims · 71.71% fewer input tokens"], "tags": "Python · RAG · LoRA/QLoRA · PEFT · Google ADK · FastAPI · Next.js", "link": "https://my-portfolio-snowy-eta.vercel.app/", "public": false, "accent": "#FF8A3D"},
+    {"slug": "vericargo", "title": "VeriCargo", "category": "AI Engineering · Google Cloud · Document Intelligence", "metric": "70–80% Faster Document Review", "description": "Gmail-integrated shipping document extraction, cross-document verification, correction and reverification workflow.", "details": ["7 critical fields · ~3 minutes per comparison", "95% match · 90–95% mismatch detection", "Prototype evaluation · not a production benchmark"], "tags": "Gemini · Cloud Run · Firestore · Node.js · Gmail API · OAuth 2.0", "link": "https://my-portfolio-snowy-eta.vercel.app/", "public": false, "accent": "#FF9EB1"},
+    {"slug": "logiwise", "title": "LogiWise", "category": "Agentic AI · AWS Cloud · SME Logistics", "metric": "Up to 62.5% Less Manual Processing", "description": "Decision-support prototype for comparing courier quotations, optimising shipping decisions and managing delivery incidents.", "details": ["100 evaluated PDF fields · 20 recommendation cases", "15 controlled incident-classification cases", "All 12 predefined controlled-testing targets met"], "tags": "PartyRock prototype · Bedrock architecture · Lambda · Step Functions", "link": "https://github.com/sky12ler/LogiWise", "public": true, "accent": "#8FD694"},
+    {"slug": "tariff-copilot", "title": "Tariff Co-Pilot", "category": "Enterprise AI · Automation · AI Governance", "metric": "~98% Active Processing Time Reduction", "description": "Governed AI-assisted customs workflow for tariff classification, origin validation, duty calculation and risk evaluation.", "details": ["Simulated batch of 50 complex shipments", "~75% fewer manual workflow steps", "Jabil IT ECP Bootcamp 2026 · Top 5"], "tags": "LLMs · RAG · HITL · RBAC · Audit Trails · Explainable AI", "link": "https://my-portfolio-snowy-eta.vercel.app/", "public": false, "accent": "#FFD45C"}
+  ],
+  "experience": {"company": "Jabil Global Business Services", "role": "IT Intern", "period": "October 2025 – January 2026", "location": "Bayan Lepas, Penang, Malaysia", "focus": "Business Analysis · AI Application Development · Web Development", "bullets": ["Developed Power BI dashboards for operational visibility and decision support.", "Designed an app-based assessment system for workflow automation and structured evaluation.", "Developed LLM-powered AI Agent flows for case classification in a safety prediction system.", "Applied RAG, Generative AI and Agentic AI to practical enterprise workflows."]},
+  "leadership": [
+    {"title": "UTAR Computer Society", "role": "Chairman · former Vice Chairman", "period": "July 2024 – October 2026", "events": "HackAttack 2.0/3.0 · AI workshops · Deloitte Recruitment Day · industry visits"},
+    {"title": "MBOT Student Chapter", "role": "Assistant Secretary", "period": "July 2024 – October 2025", "events": "Top Coder · MBOT hands-on training · DNB company visit"},
+    {"title": "NUS Singapore & UTM Johor", "role": "International Study Tour", "period": "November 2024", "events": "AI · cybersecurity infrastructure · data analytics"}
+  ],
+  "github_fallback": {"public_repositories": 19, "followers": null, "following": null, "stars": null, "commits": null, "pull_requests": null, "issues": null, "yearly_contributions": null, "current_streak": null, "longest_streak": null, "last_updated": null}
+}

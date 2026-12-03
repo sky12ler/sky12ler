@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skyler · Animated Profile Preview</title>
+  <style>
+    :root { color-scheme: dark; background: #090a0b; color: #f3eee6; font-family: system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { position: sticky; top: 0; z-index: 2; padding: 12px 20px; background: #090a0be8; border-bottom: 1px solid #26292e; }
+    header a { color: #ff8a3d; }
+    main { width: 100%; max-width: 1312px; min-width: 0; margin: 24px auto 80px; padding: 0 16px; overflow: hidden; }
+    img { display: block; width: 100%; max-width: 100%; height: auto; margin: 14px 0; }
+    .grid { display: grid; min-width: 0; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+    .grid > *, .grid img { min-width: 0; margin: 0; }
+    .contacts { grid-template-columns: repeat(4, 1fr); }
+    @media (max-width: 700px) { .grid, .contacts { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<header>Local preview · resize to 1440 / 768 / 390 px · <a href="cards/">open individual cards</a></header>
+<main>
+  <img src="cards/header.svg" alt="Header" /><img src="cards/about.svg" alt="About" />
+  <img src="cards/engineering-impact.svg" alt="Impact" /><img src="cards/tech-stack.svg" alt="Tech stack" />
+  <div class="grid"><img src="cards/github-stats.svg" alt="Stats" /><img src="cards/languages.svg" alt="Languages" /></div>
+  <img src="cards/streak.svg" alt="Streak" /><img src="cards/contribution-tetris.svg" alt="Tetris" />
+  <img src="cards/contribution-activity.svg" alt="Activity" /><img src="cards/trophies.svg" alt="Trophies" />
+  <img src="cards/github-achievements.svg" alt="Achievements" /><img src="cards/awards.svg" alt="Awards" />
+  <div class="grid"><img src="cards/project-fyp.svg" alt="FYP" /><img src="cards/project-vericargo.svg" alt="VeriCargo" /><img src="cards/project-logiwise.svg" alt="LogiWise" /><img src="cards/project-tariff-copilot.svg" alt="Tariff Co-Pilot" /></div>
+  <img src="cards/other-projects.svg" alt="Other projects" /><img src="cards/experience.svg" alt="Experience" /><img src="cards/leadership.svg" alt="Leadership" />
+  <div class="grid contacts"><img src="cards/contact-github.svg" alt="GitHub" /><img src="cards/contact-linkedin.svg" alt="LinkedIn" /><img src="cards/contact-portfolio.svg" alt="Portfolio" /><img src="cards/contact-email.svg" alt="Email" /></div>
+  <img src="cards/footer.svg" alt="Footer" />
+</main>
+</body>
+</html>
